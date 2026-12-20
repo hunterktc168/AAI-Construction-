@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">Blueprint</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_projects">Projects</string>
+    <string name="nav_intake">Intake</string>
+    <string name="nav_architecture">Architecture</string>
+    <string name="nav_blueprints">Blueprints</string>
+    <string name="nav_materials">Materials</string>
+    <string name="nav_3d">3D</string>
+    <string name="nav_research">Research</string>
+
+    <!-- Projects screen -->
+    <string name="projects_screen_title">Projects</string>
+    <string name="projects_screen_subtitle">Personal drafting workspace</string>
+    <string name="projects_new_action">New Project</string>
+    <string name="projects_empty_title">No projects yet</string>
+    <string name="projects_empty_body">Start your first build plan to move from intake spec to blueprints, materials, and a 3D render.</string>
+    <string name="projects_empty_cta">Create first project</string>
+    <string name="projects_count_singular">%1$d project</string>
+    <string name="projects_count_plural">%1$d projects</string>
+    <string name="projects_open_action">Open</string>
+    <string name="projects_rename_action">Rename</string>
+    <string name="projects_delete_action">Delete</string>
+    <string name="projects_more_options">Project options</string>
+    <string name="projects_updated_label">Updated %1$s</string>
+    <string name="projects_created_label">Created %1$s</string>
+    <string name="projects_active_badge">Active</string>
+    <string name="projects_empty_image_cd">Architectural wireframe floor plan on a drafting desk</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_create_title">New Project</string>
+    <string name="dialog_rename_title">Rename Project</string>
+    <string name="dialog_project_name_label">Project name</string>
+    <string name="dialog_project_name_placeholder">e.g. Lakeside Studio Cabin</string>
+    <string name="dialog_name_required_error">Enter a project name</string>
+    <string name="dialog_create_confirm">Create</string>
+    <string name="dialog_rename_confirm">Save</string>
+    <string name="dialog_delete_title">Delete project?</string>
+    <string name="dialog_delete_body">This removes \"%1$s\" and its saved local artifacts and research notes from this device.</string>
+    <string name="dialog_delete_confirm">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Stub destination copy -->
+    <string name="active_project_label">Active project</string>
+    <string name="no_active_project">No project selected</string>
+    <string name="select_project_cta">Choose a project</string>
+    <string name="stage_ready_badge">Stage ready</string>
+
+    <string name="intake_subtitle">Define lot dimensions, rooms, roof, and materials with guided intake.</string>
+    <string name="intake_detail">Project intake chat with structured dropdown controls will live in this step of the pipeline.</string>
+
+    <string name="architecture_subtitle">Review and adjust generated floor plan geometry and openings.</string>
+    <string name="architecture_detail">The derived PlanModel layout preview with room placement and wall segments will render here.</string>
+
+    <string name="blueprints_subtitle">Inspect dimensioned floor plan sheets and export PDF blueprints.</string>
+    <string name="blueprints_detail">Generated blueprint PDF artifacts for the active project will appear here.</string>
+
+    <string name="materials_subtitle">Inspect calculated construction quantities and export CSV takeoffs.</string>
+    <string name="materials_detail">Structured framing, roofing, exterior, and flooring material rows will appear here.</string>
+
+    <string name="render_3d_subtitle">Preview the architectural massing in Filament and save PNG renders.</string>
+    <string name="render_3d_detail">Real-time 3D scene rendering powered by Filament will appear here.</string>
+
+    <string name="research_subtitle">Run on-demand web searches and save notes to the active project.</string>
+    <string name="research_detail">You.com search results and project-linked research notes will live here.</string>
+
+    <string name="stub_status_pending">Module scheduled in next increment</string>
+
+    <!-- Intake Form -->
+    <string name="intake_form_title">Intake</string>
+    <string name="intake_form_subtitle">Manual project specification</string>
+    <string name="intake_saved_badge">Saved</string>
+    <string name="intake_unsaved_badge">Unsaved</string>
+    <string name="intake_draft_badge">Draft</string>
+    <string name="intake_no_project_title">Select or create a project first</string>
+    <string name="intake_no_project_body">Specifications are stored per project in the local database. Create or open a project to edit its dimensions and rooms.</string>
+
+    <string name="intake_section_site">Site &amp; dimensions</string>
+    <string name="intake_lot_width_label">Lot width (ft)</string>
+    <string name="intake_lot_depth_label">Lot depth (ft)</string>
+    <string name="intake_target_sqft_label">Target area (sq ft)</string>
+    <string name="intake_lot_area_badge">Lot %1$s sq ft</string>
+
+    <string name="intake_section_structure">Structure &amp; style</string>
+    <string name="intake_building_type_label">Building type</string>
+    <string name="intake_stories_label">Stories</string>
+    <string name="intake_style_label">Style</string>
+    <string name="intake_roof_type_label">Roof type</string>
+    <string name="intake_foundation_type_label">Foundation</string>
+
+    <string name="intake_section_materials">Materials &amp; finishes</string>
+    <string name="intake_exterior_material_label">Exterior material</string>
+    <string name="intake_roofing_material_label">Roofing material</string>
+    <string name="intake_flooring_label">Flooring</string>
+
+    <string name="intake_section_rooms">Rooms</string>
+    <string name="intake_rooms_count_zero">No rooms</string>
+    <string name="intake_rooms_count_one">1 room</string>
+    <string name="intake_rooms_count_many">%1$d rooms</string>
+    <string name="intake_rooms_total_area">%1$s sq ft total</string>
+    <string name="intake_rooms_empty_hint">Add rooms with name, width, and depth to define your floor plan program.</string>
+    <string name="intake_room_name_label">Room name</string>
+    <string name="intake_room_name_placeholder">e.g. Living Room</string>
+    <string name="intake_room_width_label">Width (ft)</string>
+    <string name="intake_room_depth_label">Depth (ft)</string>
+    <string name="intake_room_area_pill">%1$s sq ft</string>
+    <string name="intake_room_remove_cd">Remove room</string>
+    <string name="intake_room_index_badge">RM-%1$02d</string>
+    <string name="intake_add_room">Add room</string>
+
+    <string name="intake_save_spec">Save Spec</string>
+    <string name="intake_saving_spec">Saving…</string>
+    <string name="intake_revert">Revert</string>
+    <string name="intake_spec_saved_snackbar">Specification saved</string>
+</resources>

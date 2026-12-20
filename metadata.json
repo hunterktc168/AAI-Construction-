@@ -1,0 +1,6 @@
+{
+  "name": "Blueprint",
+  "description": "Single-user local Android app taking a personal construction project from ideation to intake, architecture, blueprints, materials list, and 3D render.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
